@@ -1,0 +1,12 @@
+table {
+  width: 100%;
+}
+
+blue_color{
+    background-color: bisque;
+}
+
+::ng-deep .mat-header-cell {
+  background-color: #1976d2; 
+  color: white;             
+}
